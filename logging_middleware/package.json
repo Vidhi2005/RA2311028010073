@@ -1,0 +1,9 @@
+{
+  "name": "logging-middleware",
+  "version": "1.0.0",
+  "description": "Custom logging middleware for Campus Notifications Microservice",
+  "main": "index.js",
+  "type": "module",
+  "keywords": ["logging", "middleware"],
+  "license": "ISC"
+}
